@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=200&section=header&text=Hi%20there,%20I'm%20Danuja%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20|%20Java%20%26%20Python%20Developer&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C6FF&height=200&section=header&text=Hi%20there,%20I%27m%20Danuja%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%26%20Python%20Developer&descAlignY=58&descSize=18" alt="header" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="340" src="https://raw.githubusercontent.com/SamirPaulb/SamirPaulb/main/assets/programming.gif" alt="coding" />
+<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding" />
 
 - 🎓 Aspiring **Software Engineer**
 - 🔭 Currently building **REST APIs with Java & Spring Boot**
@@ -92,16 +92,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=danujadulanjaya005-dev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danujadulanjaya005-dev&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danujadulanjaya005-dev&theme=radical" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=danujadulanjaya005-dev&theme=radical" alt="GitHub stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=danujadulanjaya005-dev&theme=radical" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=danujadulanjaya005-dev&theme=radical&hide_border=true&background=0D1117" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=danujadulanjaya005-dev&bg_color=0D1117&color=E100FF&line=7F00FF&point=00C6FF&area=true&hide_border=true" alt="Activity graph" />
 </p>
 
 ---
